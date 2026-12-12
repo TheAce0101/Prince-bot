@@ -1,0 +1,31 @@
+{
+  "name": "prince-md-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "PRINCE-MD WhatsApp Bot powered by Node.js and Baileys — Diamond Tech Core by Prince Tapfuma",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "pair": "node index.js --pair",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "baileys",
+    "prince-md",
+    "diamond-tech-core"
+  ],
+  "author": "Prince Tapfuma",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@distube/ytdl-core": "^4.16.12",
+    "@whiskeysockets/baileys": "^6.7.16",
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0",
+    "yt-search": "^2.12.1"
+  }
+}

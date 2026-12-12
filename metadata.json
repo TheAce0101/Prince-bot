@@ -1,0 +1,6 @@
+{
+  "name": "PRINCE-MD Studio",
+  "description": "PRINCE-MD WhatsApp Bot builder, command simulator, media mapper, and ready-to-deploy Node.js Baileys ZIP packager by Prince Tapfuma (Diamond Tech Core).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
